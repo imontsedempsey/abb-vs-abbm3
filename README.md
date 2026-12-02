@@ -29,7 +29,7 @@ Un ABB pierde eficiencia cuando se insertan datos en orden: se degenera en una l
 ## Cómo ejecutarlo
 Requiere Python 3.9+ y Tkinter (incluido en la instalación estándar de Python en Windows y macOS; en Linux: `sudo apt install python3-tk`).
 ```bash
-git clone https://github.com/<tu-usuario>/abb-vs-abbm3.git
+git clone https://github.com/imontsedempsey/abb-vs-abbm3.git
 cd abb-vs-abbm3
 pip install -r requirements.txt
 python src/menu.py
